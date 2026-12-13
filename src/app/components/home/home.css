@@ -1,0 +1,604 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+
+  padding: 120px 25px 80px;
+
+  background: #050505;
+
+  color: #ffffff;
+
+  overflow: hidden;
+}
+
+
+/* =========================
+   GRID BACKGROUND
+========================= */
+
+.grid-background {
+  position: absolute;
+
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(34, 197, 94, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 197, 94, 0.06) 1px, transparent 1px);
+
+  background-size: 50px 50px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black,
+    transparent
+  );
+
+  animation: gridMove 15s linear infinite;
+}
+
+@keyframes gridMove {
+
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(50px);
+  }
+
+}
+
+
+/* =========================
+   GLOW EFFECTS
+========================= */
+
+.glow {
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+
+  border-radius: 50%;
+
+  filter: blur(100px);
+
+  opacity: 0.18;
+
+  pointer-events: none;
+}
+
+.glow-one {
+  background: #22c55e;
+
+  top: 10%;
+  right: 10%;
+}
+
+.glow-two {
+  background: #16a34a;
+
+  bottom: 0;
+  left: 5%;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.hero-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1150px;
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 70px;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+  max-width: 650px;
+
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================
+   TERMINAL TEXT
+========================= */
+
+.terminal-text {
+  margin: 0 0 15px;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 18px;
+
+  color: #22c55e;
+}
+
+.terminal-text span {
+  color: #86efac;
+
+  margin-right: 8px;
+}
+
+
+/* =========================
+   NAME
+========================= */
+
+.hero h1 {
+  margin: 0;
+
+  font-size: 76px;
+
+  line-height: 1;
+
+  font-weight: 800;
+
+  letter-spacing: -2px;
+
+  color: #f5f5f5;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.hero h2 {
+  margin: 18px 0 25px;
+
+  font-size: 38px;
+
+  line-height: 1.2;
+
+  color: #e5e7eb;
+}
+
+.hero h2 span {
+  color: #22c55e;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.description {
+  max-width: 620px;
+
+  margin: 0 0 25px;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  color: #9ca3af;
+}
+
+
+/* =========================
+   TECH TAGS
+========================= */
+
+.tech-tags {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  margin-bottom: 30px;
+}
+
+.tech-tags span {
+  padding: 8px 13px;
+
+  border: 1px solid #1f3d2a;
+
+  border-radius: 5px;
+
+  background: rgba(34, 197, 94, 0.06);
+
+  color: #86efac;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 12px;
+
+  transition: 0.3s;
+}
+
+.tech-tags span:hover {
+  border-color: #22c55e;
+
+  background: rgba(34, 197, 94, 0.12);
+
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.hero-buttons {
+  display: flex;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+
+  padding: 13px 22px;
+
+  border-radius: 6px;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+
+/* Primary */
+
+.primary-btn {
+  background: #22c55e;
+
+  color: #041006;
+}
+
+.primary-btn:hover {
+  background: #4ade80;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 25px rgba(34, 197, 94, 0.25);
+}
+
+
+/* Resume */
+
+.secondary-btn {
+  border: 1px solid #374151;
+
+  background: #111111;
+
+  color: #e5e7eb;
+}
+
+.secondary-btn:hover {
+  border-color: #22c55e;
+
+  color: #86efac;
+
+  transform: translateY(-4px);
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.developer-status {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-top: 30px;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+
+  box-shadow: 0 0 10px #22c55e;
+
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+
+}
+
+
+/* =========================
+   PROFILE AREA
+========================= */
+
+.hero-image {
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  animation: imageFloat 4s ease-in-out infinite;
+}
+
+@keyframes imageFloat {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+}
+
+
+/* Green glow behind image */
+
+.image-glow {
+  position: absolute;
+
+  width: 330px;
+  height: 330px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+
+  filter: blur(90px);
+
+  opacity: 0.18;
+}
+
+
+/* =========================
+   CODE CARD
+========================= */
+
+.profile-card {
+  position: relative;
+
+  width: 390px;
+
+  min-height: 440px;
+
+  border: 1px solid #1f2937;
+
+  border-radius: 16px;
+
+  background: #0b0b0b;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.6),
+    0 0 40px rgba(34, 197, 94, 0.08);
+}
+
+
+/* =========================
+   CODE HEADER
+========================= */
+
+.code-header {
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 0 16px;
+
+  border-bottom: 1px solid #1f2937;
+
+  background: #111111;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+
+  border-radius: 50%;
+}
+
+.red {
+  background: #ef4444;
+}
+
+.yellow {
+  background: #eab308;
+}
+
+.green {
+  background: #22c55e;
+}
+
+
+/* =========================
+   CODE
+========================= */
+
+.code-content {
+  padding: 20px;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 12px;
+
+  line-height: 1.7;
+
+  color: #9ca3af;
+}
+
+.code-content p {
+  margin: 0;
+}
+
+.code-blue {
+  color: #60a5fa;
+}
+
+.code-green {
+  color: #4ade80;
+}
+
+.code-orange {
+  color: #fbbf24;
+}
+
+.skills-line {
+  color: #86efac;
+}
+
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.profile-image {
+  position: absolute;
+
+  width: 190px;
+
+  height: 190px;
+
+  object-fit: cover;
+
+  object-position: top center;
+
+  left: 50%;
+
+  bottom: 20px;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  border: 3px solid #22c55e;
+
+  box-shadow:
+    0 0 20px rgba(34, 197, 94, 0.35),
+    0 0 50px rgba(34, 197, 94, 0.15);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .hero-container {
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .hero-content {
+    max-width: 700px;
+  }
+
+  .tech-tags {
+    justify-content: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .developer-status {
+    justify-content: center;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .hero {
+    padding: 110px 20px 60px;
+  }
+
+  .hero h1 {
+    font-size: 55px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .profile-card {
+    width: 310px;
+
+    min-height: 390px;
+  }
+
+  .profile-image {
+    width: 160px;
+    height: 160px;
+  }
+
+}

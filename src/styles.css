@@ -1,1 +1,41 @@
-/* You can add global styles to this file, and also import other style files */
+/* =========================
+   GLOBAL DEVELOPER THEME
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  background: #0b1120;
+  color: #e5e7eb;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  cursor: pointer;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Keep fixed navbar from covering sections */
+
+section {
+  scroll-margin-top: 80px;
+}

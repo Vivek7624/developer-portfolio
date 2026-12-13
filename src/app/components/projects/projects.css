@@ -1,0 +1,366 @@
+.projects {
+  position: relative;
+
+  padding: 110px 25px;
+
+  background: #070b09;
+
+  color: #ffffff;
+
+  overflow: hidden;
+}
+
+
+/* Background glow */
+
+.projects::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  right: -220px;
+  top: 100px;
+
+  background: rgba(34, 197, 94, 0.07);
+
+  border-radius: 50%;
+
+  filter: blur(110px);
+
+  pointer-events: none;
+}
+
+
+/* Container */
+
+.section-container {
+  position: relative;
+
+  max-width: 1100px;
+
+  margin: auto;
+
+  z-index: 1;
+}
+
+
+/* Heading */
+
+.section-heading {
+  text-align: center;
+
+  margin-bottom: 60px;
+}
+
+.section-heading p {
+  margin: 0 0 10px;
+
+  color: #22c55e;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  text-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+}
+
+.section-heading h2 {
+  margin: 0;
+
+  color: #f3f4f6;
+
+  font-size: 42px;
+}
+
+
+/* Grid */
+
+.projects-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+}
+
+
+/* Card */
+
+.project-card {
+  position: relative;
+
+  padding: 28px;
+
+  min-height: 460px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  background: rgba(12, 19, 15, 0.95);
+
+  border: 1px solid rgba(34, 197, 94, 0.18);
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+/* Top glowing line */
+
+.project-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 2px;
+
+  background: #22c55e;
+
+  box-shadow: 0 0 12px #22c55e;
+
+  transform: scaleX(0);
+
+  transform-origin: left;
+
+  transition: transform 0.35s ease;
+}
+
+
+/* Hover */
+
+.project-card:hover {
+  transform: translateY(-9px);
+
+  border-color: rgba(34, 197, 94, 0.65);
+
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 25px rgba(34, 197, 94, 0.1);
+}
+
+.project-card:hover::before {
+  transform: scaleX(1);
+}
+
+
+/* Top */
+
+.project-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.project-number {
+  color: #22c55e;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+
+/* Status */
+
+.status {
+  padding: 5px 9px;
+
+  border-radius: 5px;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 10px;
+
+  font-weight: 700;
+}
+
+.status.progress {
+  color: #facc15;
+
+  background: rgba(250, 204, 21, 0.08);
+
+  border: 1px solid rgba(250, 204, 21, 0.2);
+}
+
+.status.completed {
+  color: #22c55e;
+
+  background: rgba(34, 197, 94, 0.08);
+
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+
+/* Project icon */
+
+.project-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 45px;
+
+  margin-top: 28px;
+  margin-bottom: 18px;
+
+  border: 1px solid rgba(34, 197, 94, 0.3);
+
+  border-radius: 7px;
+
+  color: #22c55e;
+
+  background: rgba(34, 197, 94, 0.05);
+
+  font-family: "Courier New", monospace;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  text-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+
+  transition: 0.3s;
+}
+
+.project-card:hover .project-icon {
+  background: rgba(34, 197, 94, 0.12);
+
+  box-shadow: 0 0 18px rgba(34, 197, 94, 0.15);
+}
+
+
+/* Title */
+
+.project-card h3 {
+  margin: 0 0 14px;
+
+  color: #f3f4f6;
+
+  font-size: 22px;
+}
+
+
+/* Description */
+
+.project-card p {
+  margin: 0 0 22px;
+
+  color: #929b95;
+
+  font-size: 14px;
+
+  line-height: 1.75;
+}
+
+
+/* Technologies */
+
+.tech-stack {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-top: auto;
+
+  margin-bottom: 25px;
+}
+
+.tech-stack span {
+  padding: 6px 9px;
+
+  border-radius: 5px;
+
+  color: #22c55e;
+
+  background: rgba(34, 197, 94, 0.06);
+
+  border: 1px solid rgba(34, 197, 94, 0.15);
+
+  font-family: "Courier New", monospace;
+
+  font-size: 11px;
+
+  font-weight: 600;
+}
+
+
+/* Footer */
+
+.project-footer {
+  padding-top: 16px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+
+  color: #6ee7a0;
+
+  font-family: "Courier New", monospace;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+  .projects-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .projects {
+    padding: 85px 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+.project-icon svg {
+  width: 40px;
+  height: 40px;
+  fill: none;
+  stroke: #22c55e;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
