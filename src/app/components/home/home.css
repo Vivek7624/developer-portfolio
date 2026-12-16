@@ -637,5 +637,51 @@
 .project-link:hover {
   color: #ffffff;
 }
+/* Project Technical Highlights */
+
+.project-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 24px;
+}
+
+.project-highlights span {
+  display: block;
+  color: #39ff88;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.project-highlights span::before {
+  content: "✓";
+  margin-right: 8px;
+  color: #39ff88;
+}
+
+/* GitHub Project Link */
+
+.project-footer.completed-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #39ff88;
+  text-decoration: none;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.project-link:hover {
+  color: #ffffff;
+}
 
 }
