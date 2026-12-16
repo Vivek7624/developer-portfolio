@@ -600,5 +600,42 @@
     width: 160px;
     height: 160px;
   }
+  .project-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.project-highlights span {
+  color: #54e58b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.project-highlights span::before {
+  content: "✓";
+  margin-right: 8px;
+  color: #39ff88;
+}
+
+.completed-footer {
+  color: #54e58b;
+}
+
+.project-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #39ff88;
+  text-decoration: none;
+  font-size: 14px;
+  margin-top: 15px;
+  transition: 0.3s ease;
+}
+
+.project-link:hover {
+  color: #ffffff;
+}
 
 }
