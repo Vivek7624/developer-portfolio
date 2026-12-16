@@ -1,111 +1,98 @@
 .skills {
-
   padding: 100px 25px;
-
   background: #07100b;
-
   color: #ffffff;
-
 }
+
+
+/* =========================
+   CONTAINER
+========================= */
 
 .section-container {
-
   max-width: 1100px;
-
   margin: auto;
-
 }
 
 
-/* Section Heading */
+/* =========================
+   SECTION HEADING
+========================= */
 
 .section-heading {
-
   text-align: center;
-
   margin-bottom: 55px;
-
 }
 
 .section-heading p {
-
   margin: 0 0 8px;
-
   color: #39ff88;
-
   font-weight: 600;
-
   letter-spacing: 1px;
-
 }
 
 .section-heading h2 {
-
   margin: 0;
-
   font-size: 40px;
-
   color: #ffffff;
-
 }
 
 
-/* Skills Grid */
+/* =========================
+   SKILLS GRID
+========================= */
 
 .skills-grid {
-
   display: grid;
-
-  grid-template-columns: 1fr 1fr;
-
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 22px;
-
 }
 
 
-/* Skill Card */
+/* =========================
+   SKILL CARD
+========================= */
 
 .skill-card {
-
   position: relative;
 
   display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 
-  align-items: center;
+  gap: 20px;
 
-  gap: 22px;
+  min-height: 235px;
+  min-width: 0;
 
-  min-height: 150px;
-
-  padding: 25px;
+  padding: 24px;
 
   background: #101812;
 
   border: 1px solid #315a42;
-
   border-radius: 14px;
 
   transition: 0.35s ease;
 
   overflow: hidden;
 
+  box-sizing: border-box;
 }
 
 
-/* Green background glow */
+/* =========================
+   GREEN BACKGROUND GLOW
+========================= */
 
 .skill-card::before {
-
   content: "";
 
   position: absolute;
 
   width: 160px;
-
   height: 160px;
 
   right: -80px;
-
   top: -80px;
 
   background: #39ff88;
@@ -116,197 +103,279 @@
 
   transition: 0.4s ease;
 
+  pointer-events: none;
 }
 
 
-/* Hover */
+/* =========================
+   CARD HOVER
+========================= */
 
 .skill-card:hover {
-
   transform: translateY(-5px);
 
   border-color: #39d978;
 
   box-shadow:
-
     0 0 12px rgba(57, 217, 120, 0.08),
-
     0 12px 30px rgba(0, 0, 0, 0.3);
-
 }
 
 .skill-card:hover::before {
-
   transform: scale(2);
-
   opacity: 0.04;
-
 }
 
 
-/* Icon Box */
+/* =========================
+   ICON BOX
+========================= */
 
 .skill-icon {
+  position: relative;
 
   flex-shrink: 0;
 
-  width: 70px;
-
-  height: 70px;
+  width: 65px;
+  height: 65px;
 
   display: flex;
 
   align-items: center;
-
   justify-content: center;
 
   border: 1px solid #35734d;
-
   border-radius: 12px;
 
   background: #14251a;
 
   box-shadow:
-
     0 0 8px rgba(57, 217, 120, 0.12);
 
   transition: 0.35s ease;
-
 }
 
 
-/* Technology Logo */
+/* =========================
+   TECHNOLOGY LOGOS
+========================= */
 
 .skill-icon i {
-
-  font-size: 38px;
+  font-size: 36px;
 
   color: #39ff88;
 
   filter:
-
     drop-shadow(0 0 4px rgba(57, 255, 136, 0.3));
 
   transition: 0.35s ease;
-
 }
 
 
-/* Icon Hover */
+/* =========================
+   SVG ICONS
+========================= */
+
+.skill-icon svg {
+  width: 36px;
+  height: 36px;
+
+  fill: none;
+  stroke: #39ff88;
+
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  filter:
+    drop-shadow(0 0 4px rgba(57, 255, 136, 0.3));
+
+  transition: 0.35s ease;
+}
+
+
+/* =========================
+   ICON HOVER
+========================= */
 
 .skill-card:hover .skill-icon {
-
   transform: scale(1.08);
 
   background: #14251a;
 
   box-shadow:
-
     0 0 12px rgba(57, 217, 120, 0.18);
-
 }
 
-.skill-card:hover .skill-icon i {
-
+.skill-card:hover .skill-icon i,
+.skill-card:hover .skill-icon svg {
   transform: scale(1.1);
-
 }
 
 
-/* Content */
+/* =========================
+   SKILL CONTENT
+========================= */
 
 .skill-content {
-
   position: relative;
 
   z-index: 1;
 
+  min-width: 0;
 }
 
 .skill-content h3 {
-
   margin: 0 0 10px;
 
-  font-size: 21px;
+  font-size: 20px;
+  font-weight: 600;
 
   color: #ffffff;
 
+  line-height: 1.4;
 }
 
 .skill-content p {
-
   margin: 0;
 
   color: #b8c8bd;
 
   font-size: 14px;
 
-  line-height: 1.6;
-
+  line-height: 1.7;
 }
 
 
-/* Tablet */
+/* =========================
+   TABLET
+========================= */
 
-@media (max-width: 850px) {
+@media (max-width: 1000px) {
 
   .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
 
-    grid-template-columns: 1fr;
+  .skill-card {
+    flex-direction: row;
+    align-items: center;
 
+    min-height: 170px;
+
+    gap: 20px;
+
+    padding: 24px;
+  }
+
+  .skill-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .skill-content h3 {
+    font-size: 20px;
   }
 
 }
 
 
-/* Mobile */
+/* =========================
+   SMALL TABLET
+========================= */
+
+@media (max-width: 700px) {
+
+  .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .skill-card {
+    min-height: 145px;
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
 
 @media (max-width: 550px) {
 
   .skills {
+    padding: 85px 20px;
+  }
 
-    padding: 90px 20px;
-
+  .section-heading {
+    margin-bottom: 40px;
   }
 
   .section-heading h2 {
-
     font-size: 34px;
-
   }
 
   .skill-card {
+    flex-direction: row;
+
+    align-items: center;
 
     gap: 16px;
 
     padding: 20px;
 
+    min-height: 135px;
   }
 
   .skill-icon {
-
-    width: 60px;
-
-    height: 60px;
-
+    width: 58px;
+    height: 58px;
   }
 
   .skill-icon i {
-
     font-size: 32px;
+  }
 
+  .skill-icon svg {
+    width: 32px;
+    height: 32px;
   }
 
   .skill-content h3 {
-
-    font-size: 19px;
-
+    font-size: 18px;
+    margin-bottom: 8px;
   }
 
   .skill-content p {
-
     font-size: 13px;
+    line-height: 1.65;
+  }
 
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .skill-card,
+  .skill-card::before,
+  .skill-icon,
+  .skill-icon i,
+  .skill-icon svg {
+    transition: none;
+  }
+
+  .skill-card:hover,
+  .skill-card:hover::before,
+  .skill-card:hover .skill-icon,
+  .skill-card:hover .skill-icon i,
+  .skill-card:hover .skill-icon svg {
+    transform: none;
   }
 
 }
