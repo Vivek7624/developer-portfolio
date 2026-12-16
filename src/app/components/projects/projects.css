@@ -1,12 +1,8 @@
 .projects {
   position: relative;
-
   padding: 110px 25px;
-
   background: #070b09;
-
   color: #ffffff;
-
   overflow: hidden;
 }
 
@@ -15,21 +11,14 @@
 
 .projects::before {
   content: "";
-
   position: absolute;
-
   width: 500px;
   height: 500px;
-
   right: -220px;
   top: 100px;
-
   background: rgba(34, 197, 94, 0.07);
-
   border-radius: 50%;
-
   filter: blur(110px);
-
   pointer-events: none;
 }
 
@@ -38,11 +27,8 @@
 
 .section-container {
   position: relative;
-
   max-width: 1100px;
-
   margin: auto;
-
   z-index: 1;
 }
 
@@ -51,29 +37,21 @@
 
 .section-heading {
   text-align: center;
-
   margin-bottom: 60px;
 }
 
 .section-heading p {
   margin: 0 0 10px;
-
   color: #22c55e;
-
   font-family: "Courier New", monospace;
-
   font-size: 15px;
-
   font-weight: 700;
-
   text-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
 }
 
 .section-heading h2 {
   margin: 0;
-
   color: #f3f4f6;
-
   font-size: 42px;
 }
 
@@ -82,9 +60,7 @@
 
 .projects-grid {
   display: grid;
-
   grid-template-columns: repeat(3, 1fr);
-
   gap: 24px;
 }
 
@@ -93,21 +69,13 @@
 
 .project-card {
   position: relative;
-
   padding: 28px;
-
   min-height: 460px;
-
   display: flex;
-
   flex-direction: column;
-
   background: rgba(12, 19, 15, 0.95);
-
   border: 1px solid rgba(34, 197, 94, 0.18);
-
   border-radius: 12px;
-
   overflow: hidden;
 
   transition:
@@ -121,23 +89,15 @@
 
 .project-card::before {
   content: "";
-
   position: absolute;
-
   top: 0;
   left: 0;
-
   width: 100%;
   height: 2px;
-
   background: #22c55e;
-
   box-shadow: 0 0 12px #22c55e;
-
   transform: scaleX(0);
-
   transform-origin: left;
-
   transition: transform 0.35s ease;
 }
 
@@ -146,7 +106,6 @@
 
 .project-card:hover {
   transform: translateY(-9px);
-
   border-color: rgba(34, 197, 94, 0.65);
 
   box-shadow:
@@ -163,21 +122,15 @@
 
 .project-top {
   display: flex;
-
   justify-content: space-between;
-
   align-items: center;
-
   gap: 10px;
 }
 
 .project-number {
   color: #22c55e;
-
   font-family: "Courier New", monospace;
-
   font-size: 14px;
-
   font-weight: 700;
 }
 
@@ -186,29 +139,21 @@
 
 .status {
   padding: 5px 9px;
-
   border-radius: 5px;
-
   font-family: "Courier New", monospace;
-
   font-size: 10px;
-
   font-weight: 700;
 }
 
 .status.progress {
   color: #facc15;
-
   background: rgba(250, 204, 21, 0.08);
-
   border: 1px solid rgba(250, 204, 21, 0.2);
 }
 
 .status.completed {
   color: #22c55e;
-
   background: rgba(34, 197, 94, 0.08);
-
   border: 1px solid rgba(34, 197, 94, 0.2);
 }
 
@@ -217,39 +162,36 @@
 
 .project-icon {
   display: flex;
-
   align-items: center;
   justify-content: center;
-
   width: 55px;
   height: 45px;
-
   margin-top: 28px;
   margin-bottom: 18px;
-
   border: 1px solid rgba(34, 197, 94, 0.3);
-
   border-radius: 7px;
-
   color: #22c55e;
-
   background: rgba(34, 197, 94, 0.05);
-
   font-family: "Courier New", monospace;
-
   font-size: 14px;
-
   font-weight: 700;
-
   text-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
-
   transition: 0.3s;
 }
 
 .project-card:hover .project-icon {
   background: rgba(34, 197, 94, 0.12);
-
   box-shadow: 0 0 18px rgba(34, 197, 94, 0.15);
+}
+
+.project-icon svg {
+  width: 40px;
+  height: 40px;
+  fill: none;
+  stroke: #22c55e;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 
@@ -257,9 +199,7 @@
 
 .project-card h3 {
   margin: 0 0 14px;
-
   color: #f3f4f6;
-
   font-size: 22px;
 }
 
@@ -268,12 +208,38 @@
 
 .project-card p {
   margin: 0 0 22px;
-
   color: #929b95;
-
   font-size: 14px;
-
   line-height: 1.75;
+}
+
+
+/* =========================
+   PROJECT TECHNICAL HIGHLIGHTS
+========================= */
+
+.project-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.project-highlights span {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #86efac;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.project-highlights span::before {
+  content: "✓";
+  color: #22c55e;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 
 
@@ -281,31 +247,20 @@
 
 .tech-stack {
   display: flex;
-
   flex-wrap: wrap;
-
   gap: 8px;
-
   margin-top: auto;
-
   margin-bottom: 25px;
 }
 
 .tech-stack span {
   padding: 6px 9px;
-
   border-radius: 5px;
-
   color: #22c55e;
-
   background: rgba(34, 197, 94, 0.06);
-
   border: 1px solid rgba(34, 197, 94, 0.15);
-
   font-family: "Courier New", monospace;
-
   font-size: 11px;
-
   font-weight: 600;
 }
 
@@ -314,16 +269,46 @@
 
 .project-footer {
   padding-top: 16px;
-
   border-top: 1px solid rgba(255, 255, 255, 0.07);
-
   color: #6ee7a0;
-
   font-family: "Courier New", monospace;
-
   font-size: 12px;
-
   font-weight: 600;
+}
+
+
+/* Completed project footer */
+
+.project-footer.completed-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+
+/* =========================
+   GITHUB PROJECT LINK
+========================= */
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #39ff88;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.project-link i {
+  font-size: 15px;
+}
+
+.project-link:hover {
+  color: #ffffff;
 }
 
 
@@ -354,13 +339,4 @@
     grid-template-columns: 1fr;
   }
 
-}
-.project-icon svg {
-  width: 40px;
-  height: 40px;
-  fill: none;
-  stroke: #22c55e;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
 }
